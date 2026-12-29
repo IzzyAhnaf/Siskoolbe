@@ -65,8 +65,8 @@ function handleDisconnect() {
 const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
-        user: 'izzyahnaf695@gmail.com',
-        pass: 'rhjb qlto uxsp cjut'
+        user: 'njut',
+        pass: '-'
     }
 });
 
